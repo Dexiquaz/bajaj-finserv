@@ -1,0 +1,6 @@
+node_modules/
+.env
+*.log
+SRM - Full Stack Paper.pdf
+SRM - Full Stack Paper.txt
+temp.py
